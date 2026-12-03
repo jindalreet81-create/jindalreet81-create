@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Reena Jindal 👋
 
-<!--
-**jindalreet81-create/jindalreet81-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech CSE (AI & ML) Student
 
-Here are some ideas to get you started:
+I am a Computer Science student at K.R. Mangalam University, interested in Artificial Intelligence, Machine Learning and Cybersecurity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Education
+- B.Tech CSE (AI & ML)
+- K.R. Mangalam University
+- Expected Graduation: 2029
+
+## 💻 Technical Skills
+- Python
+- HTML
+- CSS
+- Git
+- GitHub
+
+## 🚀 Projects
+- Smart Parking Management System
+- PrivacyLens – Student Data Privacy Dashboard
+- Smart Obstacle Detection Wristband
+
+## 📫 Contact
+- Email: jindalreet0@gmail.com
+- GitHub: https://github.com/jindalreet81-create
+-
